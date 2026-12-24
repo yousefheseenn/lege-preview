@@ -73,7 +73,7 @@ main{display:block}
 .eyebrow{margin:0 0 20px;font-size:13px;color:var(--muted);font-weight:300}
 .name{margin:0;display:flex;flex-direction:column;gap:8px}
 .name-en{font-family:var(--font-en);font-size:12px;font-weight:500;letter-spacing:.46em;text-transform:uppercase;color:var(--muted)}
-.name-ar{font-size:clamp(62px,17vw,136px);font-weight:700;line-height:.88;letter-spacing:-.01em}
+.name-ar{font-size:clamp(70px,19vw,136px);font-weight:700;line-height:.88;letter-spacing:-.01em}
 .lede{max-width:38ch;margin:22px 0 0;color:var(--ink-soft);font-size:clamp(15px,2.4vw,17px);font-weight:300;line-height:1.85;word-spacing:-.06em}
 .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .btn{
@@ -130,7 +130,7 @@ a.plat:hover .go{transform:translateX(-4px);color:var(--ink)}
 /* ---------- album ---------- */
 .album-wrap{display:grid;gap:clamp(24px,4vw,44px)}
 .album-side{display:flex;flex-direction:column;gap:14px}
-.album-cover{width:min(48vw,190px)}
+.album-cover{width:min(64vw,250px)}
 .album-cover img{aspect-ratio:1;object-fit:cover;border:1px solid var(--ink)}
 .album-note{margin:0;font-size:12px;color:var(--muted);font-weight:300;max-width:24ch}
 
